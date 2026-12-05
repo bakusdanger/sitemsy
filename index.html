@@ -100,5 +100,4 @@ q.forEach(e=>{const o=e.querySelector('output'),[a,b]=e.querySelectorAll('button
 $('nom').oninput=$('lieu').oninput=up;
 $('wa').onclick=e=>{if(!q.some(x=>+x.querySelector('output').value)){e.preventDefault();$('msg').textContent="Ajoutez d'abord au moins un produit."}else $('msg').textContent=''};
 new IntersectionObserver(e=>{seen=e[0].isIntersecting;up()}).observe($('commander').querySelector('.order'));
-
 </script></body></html>
